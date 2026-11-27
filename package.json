@@ -1,0 +1,12 @@
+{
+  "name": "x402-mcp-guard",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Streamable-HTTP MCP & x402 v2 Base USDC Security Auditor for MCP configs, SKILL.md, GitHub Actions, and npm supply chains.",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node -e \"import('./server.mjs').then(m => m.startNodeServer({ port: 8787 }).then(s => console.log('Listening on', s.baseUrl)))\"",
+    "test": "node --test test/x402_mcp_guard.test.mjs"
+  },
+  "license": "MIT"
+}

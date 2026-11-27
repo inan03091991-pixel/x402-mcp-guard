@@ -1,0 +1,6 @@
+name = "x402-mcp-guard"
+main = "server.mjs"
+compatibility_date = "2026-11-01"
+
+[vars]
+X402_FACILITATOR_URL = "https://x402.org/facilitator"

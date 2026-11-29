@@ -4,7 +4,7 @@
 import { secp256k1 } from '@noble/curves/secp256k1.js';
 import { keccak_256 } from '@noble/hashes/sha3.js';
 
-export const DEFAULT_PAY_TO = '0x5aEcF98f2C3eF56402091Ce8ACaa1B1e972E5097';
+export const DEFAULT_PAY_TO = '0x681f9a788010468f4D77BA1aAbd9fa6462766d20';
 export const BASE_MAINNET_CAIP2 = 'eip155:8453';
 export const BASE_USDC_ADDRESS = '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913';
 export const DEFAULT_PRICE_USDC_UNITS = '100000'; // $0.10 USDC (6 decimals)

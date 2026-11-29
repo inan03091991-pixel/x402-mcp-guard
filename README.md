@@ -6,7 +6,7 @@ Zero-cost serverless (`Cloudflare Workers` / `Node.js >= 22`) security auditor f
 - **Protocol**: `x402 v2` (`PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE` / `PAYMENT-RESPONSE`)
 - **Network**: `eip155:8453` (Base Mainnet)
 - **Asset**: Native USDC (`0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`)
-- **Receive-Only Experiment Wallet**: `0x5aEcF98f2C3eF56402091Ce8ACaa1B1e972E5097`
+- **Receive-Only Experiment Wallet**: `0x681f9a788010468f4D77BA1aAbd9fa6462766d20`
 - **Price**: `100000` base units (`$0.10 USDC` per full SARIF 2.1.0 audit; 10 calls = `$1.00 USD`)
 
 ## Endpoints
